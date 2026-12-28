@@ -143,15 +143,17 @@ Each one should say `BOT WINS`.
 
 <br>
 
-| Level | Who won | My deaths | My time | Bot's time |
+| Level | Who got the point | My deaths | My time | Bot's time |
 |---|---|---|---|---|
-| 1 | Me | 50 | 3:36 | 11.7 seconds |
-| 2 | Me | 131 | 8:06 | 7.0 seconds |
-| 3 | Claude | 191 | 10:00, out of time | 8.0 seconds |
+| 1 | Claude | 444 | Out of time 3 times, then 3:36 | 11.7 seconds |
+| 2 | Me | 131 | 8:05 | 7.0 seconds |
+| 3 | Claude | 191 | Out of time | 8.0 seconds |
 
-**Final score: 2 to me, 1 to Claude. 372 deaths.**
+**Final score: 2 to Claude, 1 to me. 766 deaths.**
 
-**What Claude said after level 1**
+I beat level 1 on my 4th try, after 129, 134, 131 and then 50 deaths. The rule says 10 minutes, so Claude keeps that point. The plan was 5 levels, but I gave up on level 3.
+
+**What Claude said after level 1** (it only saw the log of my 4th try)
 
 > You died 50 times, and 44 of those were on the same little spikes.
 > You run flat out, and even your quickest tap jump is a bit too big.
