@@ -6,11 +6,13 @@ This is the game from my YouTube video **"Claude Studied How I Play, Then Built 
 
 It's a troll platform game with 3 levels. After each level, Claude read a log of how I played, then built the next level around my habits. I didn't write any code.
 
+**[Play it in your browser](https://yashpatel-py.github.io/beat-me/)**
+
 ![The first screen of level 1](images/level1.png)
 
 ## Play it
 
-You need a computer with a keyboard.
+You need a computer with a keyboard. **[Play it here](https://yashpatel-py.github.io/beat-me/)**, or download it:
 
 1. Click the green **Code** button at the top of this page, then **Download ZIP**.
 2. Unzip the folder.
@@ -128,6 +130,7 @@ Each one should say `BOT WINS`.
 
 | File | What it is |
 |---|---|
+| `index.html` | The page where you pick a level |
 | `level1.html` | Level 1: Claude knows nothing about me yet |
 | `level2.html` | Level 2: built from my level 1 log |
 | `level3.html` | Level 3: built after my level 2 log |

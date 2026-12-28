@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beat Me: the game Claude built to beat me</title>
+<meta name="description" content="3 troll levels Claude built to beat me, by studying how I play. Play them in your browser.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+    font:18px/1.5 "Trebuchet MS","Segoe UI",sans-serif;color:#26324a;text-align:center;
+    background:linear-gradient(#5ab4dc,#b9e4d8 60%,#7cc8a0 60%)}
+  main{width:100%;max-width:680px;background:#fff6e3;border:5px solid #26324a;border-radius:24px;padding:32px 28px;box-shadow:0 10px 0 #26324a}
+  h1{font:900 clamp(38px,9vw,60px)/1.05 "Arial Black","Segoe UI Black",sans-serif;margin:0 0 8px}
+  p{margin:0 0 20px}
+  nav{display:grid;gap:14px;margin:0 0 22px}
+  nav a{display:block;padding:14px 18px;border:4px solid #26324a;border-radius:14px;background:#ffc93c;color:#26324a;
+    text-decoration:none;box-shadow:0 5px 0 #26324a}
+  nav a:hover{background:#ffd970}
+  nav a:active{transform:translateY(4px);box-shadow:0 1px 0 #26324a}
+  nav b{display:block;font:900 24px/1.2 "Arial Black","Segoe UI Black",sans-serif}
+  a:focus-visible{outline:4px solid #b8381a;outline-offset:3px}
+  .small{font-size:16px;margin:0 0 6px}
+  .small a{color:#26324a;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <h1>Beat Me</h1>
+  <p>Claude studied how I play, then built these levels to beat me. You get 10 minutes for each one.</p>
+  <nav aria-label="Levels">
+    <a href="level1.html"><b>Level 1</b>It doesn't know me yet</a>
+    <a href="level2.html"><b>Level 2</b>Now it knows me</a>
+    <a href="level3.html"><b>Level 3</b>It has read 2 logs about me</a>
+  </nav>
+  <p><b>You need a keyboard.</b> Arrow keys to run, Space to jump, R to restart, M for sound.</p>
+  <p class="small"><a href="https://www.youtube.com/@nobluffbuilds">No Bluff Builds on YouTube</a></p>
+  <p class="small"><a href="https://github.com/yashpatel-py/beat-me">Get the prompts and the code</a></p>
+</main>
+</body>
+</html>
